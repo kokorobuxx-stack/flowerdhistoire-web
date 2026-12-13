@@ -1,0 +1,7 @@
+# Blokir akses langsung HTTP ke file sensitif dan folder internal
+
+<FilesMatch "^\.env|\.sql$|\.gitignore$">
+Require all denied
+</FilesMatch>
+
+RedirectMatch 403 ^/flowerdhistoire/(config|app|database|views)/.\*$

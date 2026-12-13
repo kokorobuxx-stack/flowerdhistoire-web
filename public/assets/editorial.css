@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap');
+
+:root {
+    --bg-gallery: #f8f8f7;
+    --surface-pure: #ffffff;
+    --ink-charcoal: #18181b;
+    --ink-muted: #71717a;
+    --seal-crimson: #b91c1c;
+}
+
+body {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    background-color: var(--bg-gallery);
+    color: var(--ink-charcoal);
+    -webkit-font-smoothing: antialiased;
+}
+
+.font-editorial-serif {
+    font-family: 'Instrument Serif', serif;
+}
+
+.font-mono-code {
+    font-family: 'Space Mono', monospace;
+}
+
+/* Kabut silver-putih lembut (ringan & lapang) */
+.gallery-mist-banner {
+    background-color: #ffffff;
+    background-image:
+        radial-gradient(at 88% 20%, rgba(161, 161, 170, 0.22) 0px, transparent 55%),
+        radial-gradient(at 65% 85%, rgba(212, 212, 216, 0.28) 0px, transparent 50%),
+        radial-gradient(at 10% 10%, rgba(244, 244, 245, 0.8) 0px, transparent 60%);
+}
+
+/* Gradasi kartu katalog tanpa foto */
+.gallery-card-placeholder {
+    background-color: #f4f4f5;
+    background-image:
+        radial-gradient(at 80% 25%, rgba(161, 161, 170, 0.25) 0px, transparent 55%),
+        radial-gradient(at 20% 80%, rgba(228, 228, 231, 0.6) 0px, transparent 55%);
+}
+
+/* Animasi hover halus biar UI terasa hidup */
+.gallery-card {
+    transition: transform 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+                box-shadow 0.28s cubic-bezier(0.16, 1, 0.3, 1),
+                border-color 0.28s ease;
+}
+
+.gallery-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 14px 30px -12px rgba(24, 24, 27, 0.08);
+}
+
+/* Stempel merah kecil ala galeri editorial */
+.studio-seal {
+    border: 1.5px solid var(--seal-crimson);
+    color: var(--seal-crimson);
+    font-family: 'Space Mono', monospace;
+    letter-spacing: 0.08em;
+}
+
+.editorial-mesh-dark {
+    background-color: #27272a;
+    background-image:
+        radial-gradient(at 15% 20%, rgba(255, 255, 255, 0.78) 0px, transparent 52%),
+        radial-gradient(at 85% 15%, rgba(228, 228, 231, 0.65) 0px, transparent 48%),
+        radial-gradient(at 55% 55%, rgba(39, 39, 42, 0.92) 0px, transparent 65%),
+        radial-gradient(at 90% 85%, rgba(244, 244, 245, 0.85) 0px, transparent 50%),
+        radial-gradient(at 10% 90%, rgba(82, 82, 91, 0.85) 0px, transparent 55%);
+}
+
+.editorial-mesh-light {
+    background-color: #fafafa;
+    background-image:
+        radial-gradient(at 80% 20%, rgba(161, 161, 170, 0.28) 0px, transparent 55%),
+        radial-gradient(at 20% 80%, rgba(212, 212, 216, 0.35) 0px, transparent 50%);
+}
+
+.dot-matrix {
+    background-image: radial-gradient(currentColor 1.25px, transparent 1.25px);
+    background-size: 9px 9px;
+}
